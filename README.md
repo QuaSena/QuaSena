@@ -1,2 +1,2 @@
-# QuaSena
+# QuaSena Legal
 Desktop Apps
